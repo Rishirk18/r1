@@ -1,0 +1,23 @@
+{
+  "name": "playwright-javascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "coverage": "nyc playwright test"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "istanbul-lib-coverage": "^3.2.2",
+    "nyc": "^18.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+response time is  664
+<Buffer 7b 22 62 6f 6f 6b 69 6e 67 69 64 22 3a 32 36 30 37 2c 22 62 6f 6f 6b 69 6e 67 22 3a 7b 22 66 69 72 73 74 6e 61 6d 65 22 3a 22 4a 69 6d 22 2c 22 6c 61 ... 147 more bytes>
+{
+  bookingid: 2607,
+  booking: {
+    firstname: 'Jim',
+    lastname: 'Brown',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Breakfast'
+  }
+}
+2607
+[
+  { name: 'Content-Length', value: '197' },
+  { name: 'Content-Type', value: 'application/json; charset=utf-8' },
+  { name: 'Date', value: 'Sun, 13 Dec 2026 04:35:56 GMT' },
+  { name: 'Etag', value: 'W/"c5-C6yVJfm7Xq1zS47D/OBMDNL4Nk4"' },
+  {
+    name: 'Nel',
+    value: '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+  },
+  {
+    name: 'Report-To',
+    value: '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=ML1r3VuIfAcf6wTSdu4Mmd2MOhJCcGX9iGfPVwg%2FQeI%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797136556"}],"max_age":3600}'
+  },
+  {
+    name: 'Reporting-Endpoints',
+    value: 'heroku-nel="https://nel.heroku.com/reports?s=ML1r3VuIfAcf6wTSdu4Mmd2MOhJCcGX9iGfPVwg%2FQeI%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797136556"'
+  },
+  { name: 'Server', value: 'Heroku' },
+  { name: 'Via', value: '1.1 heroku-router' },
+  { name: 'X-Powered-By', value: 'Express' }
+]
+status code is  200
+status text is  OK

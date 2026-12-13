@@ -1,0 +1,3 @@
+Booking ID: 1871
+Delete Status: 201
+Created

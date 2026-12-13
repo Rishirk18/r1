@@ -1,0 +1,13 @@
+services:
+
+  playwright:
+
+    build: .
+    container_name: playwright-rishi
+    
+    volumes:
+      - .:/app
+      - ./playwright-report:/app/playwright-report
+      - ./test-results:/app/test-results
+    working_dir: /app
+    command: npx playwright test

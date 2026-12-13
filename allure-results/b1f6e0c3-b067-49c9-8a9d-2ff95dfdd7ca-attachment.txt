@@ -1,0 +1,27 @@
+response time is  699
+<Buffer 7b 22 74 6f 6b 65 6e 22 3a 22 31 39 64 32 65 32 35 31 30 36 65 36 35 30 64 22 7d>
+{ token: '19d2e25106e650d' }
+TOKEN 19d2e25106e650d
+[
+  { name: 'Content-Length', value: '27' },
+  { name: 'Content-Type', value: 'application/json; charset=utf-8' },
+  { name: 'Date', value: 'Sun, 13 Dec 2026 04:35:55 GMT' },
+  { name: 'Etag', value: 'W/"1b-X5UdxSFPvNLodsW2QtCufQh74ic"' },
+  {
+    name: 'Nel',
+    value: '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+  },
+  {
+    name: 'Report-To',
+    value: '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=%2FLrAP3x3VdMEbi7jV9uFK5Y%2F96EuuK1vwAyd8NxiDRA%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797136555"}],"max_age":3600}'
+  },
+  {
+    name: 'Reporting-Endpoints',
+    value: 'heroku-nel="https://nel.heroku.com/reports?s=%2FLrAP3x3VdMEbi7jV9uFK5Y%2F96EuuK1vwAyd8NxiDRA%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797136555"'
+  },
+  { name: 'Server', value: 'Heroku' },
+  { name: 'Via', value: '1.1 heroku-router' },
+  { name: 'X-Powered-By', value: 'Express' }
+]
+status code is  200
+status text is  OK

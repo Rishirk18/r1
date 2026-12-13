@@ -1,0 +1,14 @@
+{
+"all": true,
+ "include": [
+ "tests/**/*.js"
+ ],
+ "exclude": [
+ "node_modules/**",
+ "coverage/**",
+"playwright-report/**",
+ "allure-report/**"
+ ],
+"reporter": ["html", "text", "lcov"],
+"report-dir": "./coverage"
+}
