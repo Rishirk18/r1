@@ -1,0 +1,6 @@
+{
+  firstname: 'Dhivya',
+  lastname: 'Test',
+  totalprice: 1000,
+  depositpaid: true
+}
