@@ -63,7 +63,7 @@ test.fail('seventh test case', async()=>{
     //timeout: 30s
     //slow: 90s (triple the timeout)
 
-test('eigth test case', async()=>{
+test('eighth test case', async()=>{
     
     test.slow()
     console.log("tc1")
