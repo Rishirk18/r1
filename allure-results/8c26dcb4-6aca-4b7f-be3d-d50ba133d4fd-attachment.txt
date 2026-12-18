@@ -1,0 +1,26 @@
+{
+  firstname: 'Dhivya',
+  lastname: 'Ksamy',
+  totalprice: 111,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-06-01', checkout: '2026-07-01' },
+  additionalneeds: 'Breakfast'
+}
+Booking ID: 1122
+Token: da617e7b807381e
+PATCH Response: {
+  firstname: 'Dhivya',
+  lastname: 'Ksamy',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-06-01', checkout: '2026-07-01' },
+  additionalneeds: 'Breakfast'
+}
+PUT Response: {
+  firstname: 'Divyakarthi',
+  lastname: 'K',
+  totalprice: 2000,
+  depositpaid: false,
+  bookingdates: { checkin: '2026-08-01', checkout: '2026-08-10' },
+  additionalneeds: 'Lunch'
+}

@@ -1,0 +1,44 @@
+response time is  182
+<Buffer 7b 0a 20 20 22 75 73 65 72 49 64 22 3a 20 31 2c 0a 20 20 22 69 64 22 3a 20 31 2c 0a 20 20 22 74 69 74 6c 65 22 3a 20 22 73 75 6e 74 20 61 75 74 20 66 ... 242 more bytes>
+{
+  userId: 1,
+  id: 1,
+  title: 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit',
+  body: 'quia et suscipit\n' +
+    'suscipit recusandae consequuntur expedita et cum\n' +
+    'reprehenderit molestiae ut ut quas totam\n' +
+    'nostrum rerum est autem sunt rem eveniet architecto'
+}
+[
+  { name: 'Date', value: 'Tue, 15 Dec 2026 11:03:32 GMT' },
+  { name: 'Content-Type', value: 'application/json; charset=utf-8' },
+  { name: 'Transfer-Encoding', value: 'chunked' },
+  { name: 'Connection', value: 'keep-alive' },
+  { name: 'access-control-allow-credentials', value: 'true' },
+  { name: 'Cache-Control', value: 'max-age=43200' },
+  { name: 'etag', value: 'W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"' },
+  { name: 'expires', value: '-1' },
+  { name: 'pragma', value: 'no-cache' },
+  { name: 'vary', value: 'Origin, Accept-Encoding' },
+  { name: 'x-content-type-options', value: 'nosniff' },
+  { name: 'x-powered-by', value: 'Express' },
+  { name: 'x-ratelimit-limit', value: '3600000' },
+  { name: 'x-ratelimit-remaining', value: '3599999' },
+  { name: 'x-ratelimit-reset', value: '1790812826' },
+  {
+    name: 'Report-To',
+    value: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wRTdYYjRKr3A8CwcvpsQzD2TD%2FOrmJ5l5OulDATYXiwEllcGbl9A5V1kxISu%2FgNH8njHcpkSc3LSOpiai0Usvnc3J7%2Bzh13cPGmiZeX%2FUSHglDcgYNmpPaKPVD5J%2BLArYuivSdOeI6G43OvDBGhb3NE8AvPT2zMo8Y4q"}]}'
+  },
+  {
+    name: 'Nel',
+    value: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+  },
+  { name: 'Age', value: '9756' },
+  { name: 'cf-cache-status', value: 'HIT' },
+  { name: 'Content-Encoding', value: 'br' },
+  { name: 'Server', value: 'cloudflare' },
+  { name: 'CF-RAY', value: 'a6a4f65a49ee35aa-SIN' },
+  { name: 'alt-svc', value: 'h3=":443"; ma=86400' }
+]
+status code is  200
+status text is  OK
